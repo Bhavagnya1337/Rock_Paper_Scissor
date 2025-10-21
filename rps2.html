@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME_PAGE</title>
+    <link rel="stylesheet" href="rps2.css">
+</head>
+
+<body class="game">
+
+    <h1 style=" margin-top: 60px; margin-left: 70px;"><u>Your choice:</u></h1>
+
+    <div id="choice">
+        <button class="ch" id="cr" onclick="r()">Rock</button>
+        <button class="ch" id="cp" onclick="p()">Paper</button>
+        <button class="ch" id="cs" onclick="s()">Scissor</button>
+    </div>
+
+    <img id="ed" src="rpsimg.png">
+    <div id="nxt">
+        <h2><a href="rps2.html"><button id="plag1" style="display: none;">Play Again</button></a></h2>
+        <h2><a href="rps.html"><button id="engm1" style="display: none;">End Game</button></a></h2>
+        <div id="demo" style="display: none;">
+            <h1></h1>
+        </div>
+
+        <div id="imgs" style="display: none;">
+            <img id="rr" src="rr.png" style="display: none;">
+            <img id="pp" src="pp.png" style="display: none;">
+            <img id="ss" src="ss.png" style="display: none;">
+            <img id="rp" src="rp.png" style="display: none;">
+            <img id="rs" src="rs.png" style="display: none;">
+            <img id="ps" src="ps.png" style="display: none;">
+        </div>
+
+
+    </div>
+    
+    <script src="rps2.js"></script>
+
+</body>
+</html>

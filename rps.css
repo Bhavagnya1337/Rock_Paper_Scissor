@@ -1,0 +1,15 @@
+.index{
+    background-color: rgb(254, 157, 0);
+    text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.5);
+    color: rgb(18, 0, 137);
+    text-align: center;
+    margin: 35vmin;
+}
+.pg{
+    background-color:rgb(18, 0, 137) ;
+    color: aliceblue;
+    height: 8vmin;
+    width: 22vmin;
+    border-radius: 2vmin;
+    box-shadow: 10px 10px 20px rgb(0, 0, 0);
+}
